@@ -1,0 +1,8 @@
+version:
+sources:
+  - name: dev_db_src
+    database: dev_db
+    schema: dev_sch
+    tables:
+      - name: student_raw
+      - name: customer_details_raw
