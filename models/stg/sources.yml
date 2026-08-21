@@ -1,4 +1,4 @@
-version:
+
 sources:
   - name: dev_db_src
     database: dev_db

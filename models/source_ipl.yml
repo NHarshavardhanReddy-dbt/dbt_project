@@ -1,0 +1,17 @@
+sources:
+  - name: ipl_src
+    database: IPL_DB
+    schema: API_SCHEMA
+    tables:
+      - name: customer_details_raw
+        config:
+          freshness:
+            warn_after:
+              count: 12
+              period: hour
+            error_after:
+              count: 18
+              period: hour
+            filter: datediff('day', updated_at, current_timestamp) < 2
+          loaded_at_field: updated_at 
+          
