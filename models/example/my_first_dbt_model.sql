@@ -19,6 +19,7 @@ with source_data as (
 
 select
 id
+,id as emp_id
 from source_data
 
 /*
